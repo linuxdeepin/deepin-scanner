@@ -4,12 +4,12 @@
 <context>
     <name>Application</name>
     <message>
-        <location filename="../src/main.cpp" line="34"/>
+        <location filename="../src/main.cpp" line="37"/>
         <source>Deepin Scanner</source>
         <translation>දීපින් ස්කානරය</translation>
     </message>
     <message>
-        <location filename="../src/main.cpp" line="38"/>
+        <location filename="../src/main.cpp" line="41"/>
         <source>Scanner Manager is a scanner tool that supports a variety of scanning devices</source>
         <translation>ස්කානර මානාජරය හෝ ස්කානර ප්‍රවේශය යනු ස්කානර පරිගණකයන් සහ ස්කාන් දේශන් සඳහා ප්‍රතිශ්‍රිතියක් ඇති ප්‍රමාණික ප්‍රවේශයකි</translation>
     </message>
@@ -17,7 +17,7 @@
 <context>
     <name>LoadingDialog</name>
     <message>
-        <location filename="../src/ui/loadingdialog.cpp" line="23"/>
+        <location filename="../src/ui/loadingdialog.cpp" line="30"/>
         <source>Loading...</source>
         <translation>ඇණවුම් කරමින් තිබේ</translation>
     </message>
@@ -25,17 +25,21 @@
 <context>
     <name>MainWindow</name>
     <message>
-        <location filename="../src/mainwindow.cpp" line="40"/>
+        <location filename="../src/mainwindow.cpp" line="42"/>
         <source>Scanner Manager</source>
         <translation>ස්කානර මානාජරය</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="96"/>
-        <source>Loading devices...</source>
-        <translation>දේශන් ඇණවුම් කරමින් තිබේ</translation>
+        <location filename="../src/mainwindow.cpp" line="207"/>
+        <source>Failed to open the device.</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="124"/>
+        <source>Loading devices...</source>
+        <translation type="vanished">දේශන් ඇණවුම් කරමින් තිබේ</translation>
+    </message>
+    <message>
+        <location filename="../src/mainwindow.cpp" line="174"/>
         <source>Opening device...</source>
         <translation>දේශය ඇණවුම් කරමින් තිබේ</translation>
     </message>
@@ -43,95 +47,126 @@
 <context>
     <name>ScanWidget</name>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="68"/>
+        <location filename="../src/ui/scanwidget.cpp" line="91"/>
         <source>Scan Settings</source>
         <translation>ස්කානර සැකසූම්</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="94"/>
+        <location filename="../src/ui/scanwidget.cpp" line="117"/>
         <source>Resolution</source>
         <translation>කාර්යාංශය</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="105"/>
+        <location filename="../src/ui/scanwidget.cpp" line="128"/>
         <source>Color Mode</source>
         <translation>රාජ්‍ය ප්‍රකාශය</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="116"/>
+        <location filename="../src/ui/scanwidget.cpp" line="139"/>
         <source>Image Format</source>
         <translation>අතර්ගත ප්‍රකාශය</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="134"/>
+        <location filename="../src/ui/scanwidget.cpp" line="150"/>
+        <source>Paper Size</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/ui/scanwidget.cpp" line="168"/>
         <source>Scan</source>
         <translation>ස්කාන් කරන්න</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="141"/>
+        <location filename="../src/ui/scanwidget.cpp" line="175"/>
         <source>View Scanned Image</source>
         <translation>ස්කාන් කරන ප්‍රතිඵලය බලන්න</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="155"/>
+        <location filename="../src/ui/scanwidget.cpp" line="189"/>
         <source>Scan history will be shown here</source>
         <translation>ස්කාන් කරන ප්‍රතිඵලය මෙහි පෙනේ</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="202"/>
+        <location filename="../src/ui/scanwidget.cpp" line="237"/>
         <source>Scan Mode</source>
         <translation>ස්කාන් ප්‍රකාශය</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="203"/>
+        <location filename="../src/ui/scanwidget.cpp" line="248"/>
+        <location filename="../src/ui/scanwidget.cpp" line="260"/>
+        <location filename="../src/ui/scanwidget.cpp" line="263"/>
         <source>Flatbed</source>
         <translation>ප්‍රමාණික දේශය</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="206"/>
+        <location filename="../src/ui/scanwidget.cpp" line="251"/>
+        <source>ADF</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/ui/scanwidget.cpp" line="254"/>
+        <source>Duplex</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/ui/scanwidget.cpp" line="267"/>
         <source>Video Format</source>
         <translation>වීඩියෝ ප්‍රකාශය</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="210"/>
+        <location filename="../src/ui/scanwidget.cpp" line="271"/>
         <source>Color</source>
         <translation>රාජ්‍යය</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="210"/>
+        <location filename="../src/ui/scanwidget.cpp" line="271"/>
         <source>Grayscale</source>
         <translation>රාජ්‍ය අතර්ගතය</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="210"/>
+        <location filename="../src/ui/scanwidget.cpp" line="271"/>
         <source>Black White</source>
         <translation>කාබ්‍රි අතර්ගතය</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="251"/>
+        <location filename="../src/ui/scanwidget.cpp" line="277"/>
+        <source>Auto</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/ui/scanwidget.cpp" line="341"/>
         <source>Device not initialized</source>
         <translation>දේශය නොමැති අවස්ථාව</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="305"/>
+        <location filename="../src/ui/scanwidget.cpp" line="409"/>
         <source>Initializing preview...</source>
         <translation>ප්‍රතිඵලය නිර්මාණය කරමින් තිබේ</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="311"/>
+        <location filename="../src/ui/scanwidget.cpp" line="418"/>
         <source>Device preview not available</source>
         <translation>දේශය ප්‍රතිඵලය නොමැති අවස්ථාව</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="336"/>
+        <location filename="../src/ui/scanwidget.cpp" line="454"/>
         <source>No preview image</source>
         <translation>ප්‍රතිඵලය නොමැති අතර්ගතය</translation>
+    </message>
+    <message>
+        <location filename="../src/ui/scanwidget.cpp" line="657"/>
+        <source>Scan completed, saved to: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/ui/scanwidget.cpp" line="661"/>
+        <source>Failed to save scan.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
     <name>ScannerDevice</name>
     <message>
-        <location filename="../src/device/scannerdevice.cpp" line="227"/>
         <source>No scanner devices found. Possible solutions:
 1. Ensure scanner is connected and powered on
 2. Run command: sudo gpasswd -a $USER scanner
@@ -139,78 +174,133 @@
 4. Install required driver package: sudo apt-get install libsane-extras
 5. For network scanners, check network configuration
 6. Reconnect USB cable or restart computer</source>
-        <translation>ස්කානර දේශන් නොමැත. අවස්ථා විස්තරය: 1. ස්කානරය සම්බන්ධ කර අවසන් කරන්න 2. කුලුණු අතර්ගතය: sudo gpasswd -a $USER scanner 3. SANE නිවේදනය කරන්න: sudo service saned restart 4. අවශ්‍ය අතර්ගත ප්‍රමාණය අතර්ගතය: sudo apt-get install libsane-extras 5. ස්නාක් ස්කානරය සඳහා, නොවේදිය අතර්ගතය අවලභාය කරන්න 6. USB සම්බන්ධ කුලුණු අවලභාය කරන්න හෝ පරිගණකය අවසන් කරන්න</translation>
+        <translation type="vanished">ස්කානර දේශන් නොමැත. අවස්ථා විස්තරය: 1. ස්කානරය සම්බන්ධ කර අවසන් කරන්න 2. කුලුණු අතර්ගතය: sudo gpasswd -a $USER scanner 3. SANE නිවේදනය කරන්න: sudo service saned restart 4. අවශ්‍ය අතර්ගත ප්‍රමාණය අතර්ගතය: sudo apt-get install libsane-extras 5. ස්නාක් ස්කානරය සඳහා, නොවේදිය අතර්ගතය අවලභාය කරන්න 6. USB සම්බන්ධ කුලුණු අවලභාය කරන්න හෝ පරිගණකය අවසන් කරන්න</translation>
     </message>
     <message>
-        <location filename="../src/device/scannerdevice.cpp" line="364"/>
         <source>Scanner not opened</source>
-        <translation>ස්කානරය නොමැති අවස්ථාව</translation>
+        <translation type="vanished">ස්කානරය නොමැති අවස්ථාව</translation>
     </message>
     <message>
-        <location filename="../src/device/scannerdevice.cpp" line="374"/>
         <source>Failed to get scanner parameters: %1</source>
-        <translation>ස්කානරයෙන් ප්‍රමාණය නොමැති අවස්ථාව: %1</translation>
+        <translation type="vanished">ස්කානරයෙන් ප්‍රමාණය නොමැති අවස්ථාව: %1</translation>
     </message>
     <message>
-        <location filename="../src/device/scannerdevice.cpp" line="389"/>
         <source>Failed to start scan: %1</source>
-        <translation>ස්කාන් කරන අවස්ථාව: %1</translation>
+        <translation type="vanished">ස්කාන් කරන අවස්ථාව: %1</translation>
     </message>
     <message>
-        <location filename="../src/device/scannerdevice.cpp" line="901"/>
         <source>Failed to save test image</source>
-        <translation>ස්කාන් කරන පරීක්ෂා අතර්ගතය නොසිතිය අවස්ථාව</translation>
+        <translation type="vanished">ස්කාන් කරන පරීක්ෂා අතර්ගතය නොසිතිය අවස්ථාව</translation>
     </message>
     <message>
-        <location filename="../src/device/scannerdevice.cpp" line="150"/>
+        <location filename="../src/device/scannerdevice.cpp" line="53"/>
+        <location filename="../src/device/scannerdevice.cpp" line="129"/>
         <source>Scanner has been disconnected</source>
         <translation>ස්කෑනරය විසන්ධි වී ඇත</translation>
+    </message>
+    <message>
+        <location filename="../src/device/scannerdevice.cpp" line="144"/>
+        <source>A scan is already in progress.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/device/scannerdevice.cpp" line="327"/>
+        <source>Failed to load scanned image from temp file.</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>ScannerWorker</name>
+    <message>
+        <location filename="../src/device/scannerdevice.cpp" line="461"/>
+        <source>Failed to get device list: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/device/scannerdevice.cpp" line="577"/>
+        <source>Failed to open SANE device &apos;%1&apos;: %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/device/scannerdevice.cpp" line="736"/>
+        <source>Scanner not opened</source>
+        <translation type="unfinished">ස්කානරය නොමැති අවස්ථාව</translation>
+    </message>
+    <message>
+        <location filename="../src/device/scannerdevice.cpp" line="752"/>
+        <source>Failed to open SANE device &apos;%1&apos;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/device/scannerdevice.cpp" line="778"/>
+        <source>Failed to start scan: %1</source>
+        <translation type="unfinished">ස්කාන් කරන අවස්ථාව: %1</translation>
+    </message>
+    <message>
+        <location filename="../src/device/scannerdevice.cpp" line="794"/>
+        <source>Failed to open temporary output file.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/device/scannerdevice.cpp" line="810"/>
+        <source>Scan canceled by user</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/device/scannerdevice.cpp" line="816"/>
+        <source>Scan failed during read: %1</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
     <name>ScannersWidget</name>
     <message>
-        <location filename="../src/ui/scannerswidget.cpp" line="29"/>
+        <location filename="../src/ui/scannerswidget.cpp" line="48"/>
         <source>Scanner Devices</source>
         <translation>ස්කානර දේශන්</translation>
     </message>
     <message>
-        <location filename="../src/ui/scannerswidget.cpp" line="72"/>
+        <location filename="../src/ui/scannerswidget.cpp" line="160"/>
         <source>Scanner</source>
         <translation>ස්කානරය</translation>
     </message>
     <message>
-        <location filename="../src/ui/scannerswidget.cpp" line="144"/>
+        <location filename="../src/ui/scannerswidget.cpp" line="237"/>
         <source>Idle</source>
         <translation>අභිරාම්</translation>
     </message>
     <message>
-        <location filename="../src/ui/scannerswidget.cpp" line="78"/>
+        <location filename="../src/ui/scannerswidget.cpp" line="164"/>
         <source>Webcam</source>
         <translation>වෙබ්කැම්</translation>
     </message>
     <message>
-        <location filename="../src/ui/scannerswidget.cpp" line="83"/>
+        <location filename="../src/ui/scannerswidget.cpp" line="65"/>
+        <source>Loading devices...</source>
+        <translation type="unfinished">දේශන් ඇණවුම් කරමින් තිබේ</translation>
+    </message>
+    <message>
+        <location filename="../src/ui/scannerswidget.cpp" line="171"/>
         <source>No devices found</source>
         <translation>කුඩා යානා අභිරාම් නොමැත</translation>
     </message>
     <message>
-        <location filename="../src/ui/scannerswidget.cpp" line="152"/>
+        <location filename="../src/ui/scannerswidget.cpp" line="245"/>
         <source>Model: %1</source>
         <translation>මෝඩල්: %1</translation>
     </message>
     <message>
-        <location filename="../src/ui/scannerswidget.cpp" line="153"/>
+        <location filename="../src/ui/scannerswidget.cpp" line="246"/>
         <source>Status: %1</source>
         <translation>ස්ථිතිය: %1</translation>
     </message>
     <message>
-        <location filename="../src/ui/scannerswidget.cpp" line="128"/>
+        <location filename="../src/ui/scannerswidget.cpp" line="221"/>
         <source>Scan</source>
         <translation>සැක්</translation>
     </message>
     <message>
-        <location filename="../src/ui/scannerswidget.cpp" line="148"/>
+        <location filename="../src/ui/scannerswidget.cpp" line="241"/>
         <source>Offline</source>
         <translation>ඕෆ්ලයින්</translation>
     </message>
@@ -218,72 +308,83 @@
 <context>
     <name>WebcamDevice</name>
     <message>
-        <location filename="../src/device/webcamdevice.cpp" line="264"/>
         <source>Cannot get device path, cannot set resolution</source>
-        <translation>උපාංගය අභිරාම් අභිරාම් අභිරාම් දිග සකසා නොහැක</translation>
+        <translation type="vanished">උපාංගය අභිරාම් අභිරාම් අභිරාම් දිග සකසා නොහැක</translation>
     </message>
     <message>
-        <location filename="../src/device/webcamdevice.cpp" line="273"/>
         <source>Failed to reopen device</source>
-        <translation>උපාංගය අන්තර්ගත කළ නොහැක</translation>
+        <translation type="vanished">උපාංගය අන්තර්ගත කළ නොහැක</translation>
     </message>
     <message>
-        <location filename="../src/device/webcamdevice.cpp" line="307"/>
+        <location filename="../src/device/webcamdevice.cpp" line="263"/>
+        <source>Device not open, cannot set resolution</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/device/webcamdevice.cpp" line="311"/>
+        <location filename="../src/device/webcamdevice.cpp" line="326"/>
         <source>Failed to set requested resolution</source>
         <translation>අපේක්ෂිත දිග සකසා නොහැක</translation>
     </message>
     <message>
-        <location filename="../src/device/webcamdevice.cpp" line="320"/>
+        <location filename="../src/device/webcamdevice.cpp" line="344"/>
         <source>Memory mapping failed</source>
         <translation>ස්ථානගත කිරීම අසාමාන්‍ය විය</translation>
     </message>
     <message>
-        <location filename="../src/device/webcamdevice.cpp" line="360"/>
+        <location filename="../src/device/webcamdevice.cpp" line="353"/>
+        <source>Failed to restart stream after resolution change</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/device/webcamdevice.cpp" line="394"/>
         <source>Device not properly initialized</source>
         <translation>උපාංගය අභිරාම් අභිරාම් අභිරාම් නොවේ</translation>
     </message>
     <message>
-        <location filename="../src/device/webcamdevice.cpp" line="390"/>
+        <location filename="../src/device/webcamdevice.cpp" line="422"/>
         <source>Buffer initialization failed</source>
         <translation>බුෆර් අභිරාම් අභිරාම් අභිරාම් නොවේ</translation>
     </message>
     <message>
-        <location filename="../src/device/webcamdevice.cpp" line="406"/>
+        <location filename="../src/device/webcamdevice.cpp" line="438"/>
         <source>Buffer reinitialization failed</source>
         <translation>බුෆර් අන්තර්ගත කළ නොහැක</translation>
     </message>
     <message>
-        <location filename="../src/device/webcamdevice.cpp" line="437"/>
+        <location filename="../src/device/webcamdevice.cpp" line="482"/>
         <source>Failed to enqueue buffer: %1</source>
         <translation>බුෆර් අභිරාම් අභිරාම් අභිරාම් නොවේ: %1</translation>
     </message>
     <message>
-        <location filename="../src/device/webcamdevice.cpp" line="448"/>
+        <location filename="../src/device/webcamdevice.cpp" line="512"/>
         <source>Failed to start video stream: %1</source>
         <translation>වීඩියෝ අභිරාම් අභිරාම් අභිරාම් නොවේ: %1</translation>
     </message>
     <message>
-        <location filename="../src/device/webcamdevice.cpp" line="539"/>
+        <location filename="../src/device/webcamdevice.cpp" line="712"/>
         <source>Device not initialized or invalid file descriptor</source>
         <translation>උපාංගය අභිරාම් අභිරාම් අභිරාම් නොවේ හෝ අන්විත අභිරාම් අභිරාම් අභිරාම් නොවේ</translation>
     </message>
     <message>
-        <location filename="../src/device/webcamdevice.cpp" line="559"/>
+        <location filename="../src/device/webcamdevice.cpp" line="735"/>
         <source>Failed to start video stream, capture failed</source>
         <translation>වීඩියෝ අභිරාම් අභිරාම් අභිරාම් නොවේ, අභිරාම් අභිරාම් අභිරාම් නොවේ</translation>
     </message>
     <message>
-        <location filename="../src/device/webcamdevice.cpp" line="600"/>
         <source>Failed to get image frame</source>
-        <translation>අභිරාම් අභිරාම් අභිරාම් නොවේ</translation>
+        <translation type="vanished">අභිරාම් අභිරාම් අභිරාම් නොවේ</translation>
     </message>
     <message>
-        <location filename="../src/device/webcamdevice.cpp" line="654"/>
+        <location filename="../src/device/webcamdevice.cpp" line="837"/>
         <source>Failed to capture valid image, please check camera connection</source>
         <translation>වලංගු පින්තූරය ගැනීමට අසමත් විය, කරුණාකර කැමරා සම්බන්ධතාවය පරීක්ෂා කරන්න</translation>
     </message>
     <message>
-        <location filename="../src/device/webcamdevice.cpp" line="543"/>
+        <location filename="../src/device/webcamdevice.cpp" line="644"/>
+        <location filename="../src/device/webcamdevice.cpp" line="645"/>
+        <location filename="../src/device/webcamdevice.cpp" line="786"/>
+        <location filename="../src/device/webcamdevice.cpp" line="787"/>
         <source>Device has been disconnected</source>
         <translation>උපාංගය විසන්ධි වී ඇත</translation>
     </message>

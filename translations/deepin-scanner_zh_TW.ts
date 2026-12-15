@@ -46,12 +46,12 @@ Scanner functionality will be unavailable.</source>
         <translation type="vanished">載入設備中...</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="173"/>
+        <location filename="../src/mainwindow.cpp" line="174"/>
         <source>Opening device...</source>
         <translation>開啟設備中...</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="206"/>
+        <location filename="../src/mainwindow.cpp" line="207"/>
         <source>Failed to open the device.</source>
         <translation>開啟裝置失敗。</translation>
     </message>
@@ -59,37 +59,37 @@ Scanner functionality will be unavailable.</source>
 <context>
     <name>ScanWidget</name>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="77"/>
+        <location filename="../src/ui/scanwidget.cpp" line="91"/>
         <source>Scan Settings</source>
         <translation>掃描設定</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="103"/>
+        <location filename="../src/ui/scanwidget.cpp" line="117"/>
         <source>Resolution</source>
         <translation>解析度</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="114"/>
+        <location filename="../src/ui/scanwidget.cpp" line="128"/>
         <source>Color Mode</source>
         <translation>色彩模式</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="125"/>
+        <location filename="../src/ui/scanwidget.cpp" line="139"/>
         <source>Image Format</source>
         <translation>圖像格式</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="136"/>
+        <location filename="../src/ui/scanwidget.cpp" line="150"/>
         <source>Paper Size</source>
         <translation>幅面設置</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="161"/>
+        <location filename="../src/ui/scanwidget.cpp" line="175"/>
         <source>View Scanned Image</source>
         <translation>查看掃描圖像</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="154"/>
+        <location filename="../src/ui/scanwidget.cpp" line="168"/>
         <source>Scan</source>
         <translation>掃描</translation>
     </message>
@@ -98,85 +98,84 @@ Scanner functionality will be unavailable.</source>
         <translation type="vanished">儲存</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="223"/>
+        <location filename="../src/ui/scanwidget.cpp" line="237"/>
         <source>Scan Mode</source>
         <translation>掃描模式</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="234"/>
-        <location filename="../src/ui/scanwidget.cpp" line="246"/>
-        <location filename="../src/ui/scanwidget.cpp" line="249"/>
+        <location filename="../src/ui/scanwidget.cpp" line="248"/>
+        <location filename="../src/ui/scanwidget.cpp" line="260"/>
+        <location filename="../src/ui/scanwidget.cpp" line="263"/>
         <source>Flatbed</source>
         <translation>平板掃描</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="240"/>
+        <location filename="../src/ui/scanwidget.cpp" line="254"/>
         <source>Duplex</source>
         <translation>雙面掃描</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="253"/>
+        <location filename="../src/ui/scanwidget.cpp" line="267"/>
         <source>Video Format</source>
         <translation>影片格式</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="257"/>
+        <location filename="../src/ui/scanwidget.cpp" line="271"/>
         <source>Color</source>
         <translation>彩色</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="257"/>
+        <location filename="../src/ui/scanwidget.cpp" line="271"/>
         <source>Grayscale</source>
         <translation>灰階</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="257"/>
+        <location filename="../src/ui/scanwidget.cpp" line="271"/>
         <source>Black White</source>
         <translation>黑白</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="630"/>
+        <location filename="../src/ui/scanwidget.cpp" line="657"/>
         <source>Scan completed, saved to: %1</source>
         <translation>掃描完成，已儲存至：%1</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="634"/>
+        <location filename="../src/ui/scanwidget.cpp" line="661"/>
         <source>Failed to save scan.</source>
         <translation>掃描儲存失敗。</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="237"/>
+        <location filename="../src/ui/scanwidget.cpp" line="251"/>
         <source>ADF</source>
         <translation>ADF</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="175"/>
+        <location filename="../src/ui/scanwidget.cpp" line="189"/>
         <source>Scan history will be shown here</source>
         <translation>掃描歷史將顯示在這裡</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="263"/>
+        <location filename="../src/ui/scanwidget.cpp" line="277"/>
         <source>Auto</source>
         <translation>自動</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="327"/>
+        <location filename="../src/ui/scanwidget.cpp" line="341"/>
         <source>Device not initialized</source>
         <translation>設備未初始化</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="395"/>
-        <location filename="../src/ui/scanwidget.cpp" line="500"/>
+        <location filename="../src/ui/scanwidget.cpp" line="409"/>
         <source>Initializing preview...</source>
         <translation>正在初始化預覽...</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="404"/>
+        <location filename="../src/ui/scanwidget.cpp" line="418"/>
         <source>Device preview not available</source>
         <translation>設備預覽不可用</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="436"/>
+        <location filename="../src/ui/scanwidget.cpp" line="454"/>
         <source>No preview image</source>
         <translation>無預覽圖像</translation>
     </message>
@@ -220,18 +219,18 @@ Scanner functionality will be unavailable.</source>
         <translation type="vanished">取得裝置清單失敗：%1</translation>
     </message>
     <message>
-        <location filename="../src/device/scannerdevice.cpp" line="143"/>
+        <location filename="../src/device/scannerdevice.cpp" line="144"/>
         <source>A scan is already in progress.</source>
         <translation>掃描正在進行中。</translation>
     </message>
     <message>
-        <location filename="../src/device/scannerdevice.cpp" line="326"/>
+        <location filename="../src/device/scannerdevice.cpp" line="327"/>
         <source>Failed to load scanned image from temp file.</source>
         <translation>從暫存檔載入掃描影像失敗。</translation>
     </message>
     <message>
-        <location filename="../src/device/scannerdevice.cpp" line="52"/>
-        <location filename="../src/device/scannerdevice.cpp" line="128"/>
+        <location filename="../src/device/scannerdevice.cpp" line="53"/>
+        <location filename="../src/device/scannerdevice.cpp" line="129"/>
         <source>Scanner has been disconnected</source>
         <translation>掃描儀已斷開連線</translation>
     </message>
@@ -239,37 +238,42 @@ Scanner functionality will be unavailable.</source>
 <context>
     <name>ScannerWorker</name>
     <message>
-        <location filename="../src/device/scannerdevice.cpp" line="431"/>
+        <location filename="../src/device/scannerdevice.cpp" line="577"/>
         <source>Failed to open SANE device &apos;%1&apos;: %2</source>
         <translation>開啟SANE裝置&apos;%1&apos;失敗：%2</translation>
     </message>
     <message>
-        <location filename="../src/device/scannerdevice.cpp" line="555"/>
+        <location filename="../src/device/scannerdevice.cpp" line="736"/>
         <source>Scanner not opened</source>
         <translation>掃描儀未開啟</translation>
     </message>
     <message>
-        <location filename="../src/device/scannerdevice.cpp" line="586"/>
+        <location filename="../src/device/scannerdevice.cpp" line="752"/>
+        <source>Failed to open SANE device &apos;%1&apos;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/device/scannerdevice.cpp" line="778"/>
         <source>Failed to start scan: %1</source>
         <translation>開始掃描失敗：%1</translation>
     </message>
     <message>
-        <location filename="../src/device/scannerdevice.cpp" line="594"/>
+        <location filename="../src/device/scannerdevice.cpp" line="794"/>
         <source>Failed to open temporary output file.</source>
         <translation>開啟暫存輸出檔案失敗。</translation>
     </message>
     <message>
-        <location filename="../src/device/scannerdevice.cpp" line="610"/>
+        <location filename="../src/device/scannerdevice.cpp" line="810"/>
         <source>Scan canceled by user</source>
         <translation>使用者已取消掃描</translation>
     </message>
     <message>
-        <location filename="../src/device/scannerdevice.cpp" line="616"/>
+        <location filename="../src/device/scannerdevice.cpp" line="816"/>
         <source>Scan failed during read: %1</source>
         <translation>讀取時掃描失敗：%1</translation>
     </message>
     <message>
-        <location filename="../src/device/scannerdevice.cpp" line="382"/>
+        <location filename="../src/device/scannerdevice.cpp" line="461"/>
         <source>Failed to get device list: %1</source>
         <translation>取得裝置清單失敗：%1</translation>
     </message>
@@ -277,7 +281,7 @@ Scanner functionality will be unavailable.</source>
 <context>
     <name>ScannersWidget</name>
     <message>
-        <location filename="../src/ui/scannerswidget.cpp" line="29"/>
+        <location filename="../src/ui/scannerswidget.cpp" line="48"/>
         <source>Scanner Devices</source>
         <translation>掃描儀設備</translation>
     </message>
@@ -286,47 +290,47 @@ Scanner functionality will be unavailable.</source>
         <translation type="vanished">重新整理</translation>
     </message>
     <message>
-        <location filename="../src/ui/scannerswidget.cpp" line="120"/>
+        <location filename="../src/ui/scannerswidget.cpp" line="160"/>
         <source>Scanner</source>
         <translation>掃描儀</translation>
     </message>
     <message>
-        <location filename="../src/ui/scannerswidget.cpp" line="197"/>
+        <location filename="../src/ui/scannerswidget.cpp" line="237"/>
         <source>Idle</source>
         <translation>閒置</translation>
     </message>
     <message>
-        <location filename="../src/ui/scannerswidget.cpp" line="124"/>
+        <location filename="../src/ui/scannerswidget.cpp" line="164"/>
         <source>Webcam</source>
         <translation>網路攝影機</translation>
     </message>
     <message>
-        <location filename="../src/ui/scannerswidget.cpp" line="131"/>
+        <location filename="../src/ui/scannerswidget.cpp" line="171"/>
         <source>No devices found</source>
         <translation>未找到設備</translation>
     </message>
     <message>
-        <location filename="../src/ui/scannerswidget.cpp" line="201"/>
+        <location filename="../src/ui/scannerswidget.cpp" line="241"/>
         <source>Offline</source>
         <translation>離線</translation>
     </message>
     <message>
-        <location filename="../src/ui/scannerswidget.cpp" line="205"/>
+        <location filename="../src/ui/scannerswidget.cpp" line="245"/>
         <source>Model: %1</source>
         <translation>型號：%1</translation>
     </message>
     <message>
-        <location filename="../src/ui/scannerswidget.cpp" line="206"/>
+        <location filename="../src/ui/scannerswidget.cpp" line="246"/>
         <source>Status: %1</source>
         <translation>狀態：%1</translation>
     </message>
     <message>
-        <location filename="../src/ui/scannerswidget.cpp" line="181"/>
+        <location filename="../src/ui/scannerswidget.cpp" line="221"/>
         <source>Scan</source>
         <translation>掃描</translation>
     </message>
     <message>
-        <location filename="../src/ui/scannerswidget.cpp" line="46"/>
+        <location filename="../src/ui/scannerswidget.cpp" line="65"/>
         <source>Loading devices...</source>
         <translation>載入設備中...</translation>
     </message>
@@ -334,57 +338,66 @@ Scanner functionality will be unavailable.</source>
 <context>
     <name>WebcamDevice</name>
     <message>
-        <location filename="../src/device/webcamdevice.cpp" line="288"/>
         <source>Cannot get device path, cannot set resolution</source>
-        <translation>無法獲取設備路徑，無法設定解析度</translation>
+        <translation type="vanished">無法獲取設備路徑，無法設定解析度</translation>
     </message>
     <message>
-        <location filename="../src/device/webcamdevice.cpp" line="299"/>
         <source>Failed to reopen device</source>
-        <translation>重新開啟設備失敗</translation>
+        <translation type="vanished">重新開啟設備失敗</translation>
     </message>
     <message>
-        <location filename="../src/device/webcamdevice.cpp" line="333"/>
+        <location filename="../src/device/webcamdevice.cpp" line="263"/>
+        <source>Device not open, cannot set resolution</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/device/webcamdevice.cpp" line="311"/>
+        <location filename="../src/device/webcamdevice.cpp" line="326"/>
         <source>Failed to set requested resolution</source>
         <translation>設定請求的解析度失敗</translation>
     </message>
     <message>
-        <location filename="../src/device/webcamdevice.cpp" line="346"/>
+        <location filename="../src/device/webcamdevice.cpp" line="344"/>
         <source>Memory mapping failed</source>
         <translation>記憶體映射失敗</translation>
     </message>
     <message>
-        <location filename="../src/device/webcamdevice.cpp" line="399"/>
+        <location filename="../src/device/webcamdevice.cpp" line="353"/>
+        <source>Failed to restart stream after resolution change</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/device/webcamdevice.cpp" line="394"/>
         <source>Device not properly initialized</source>
         <translation>設備未正確初始化</translation>
     </message>
     <message>
-        <location filename="../src/device/webcamdevice.cpp" line="427"/>
+        <location filename="../src/device/webcamdevice.cpp" line="422"/>
         <source>Buffer initialization failed</source>
         <translation>緩衝區初始化失敗</translation>
     </message>
     <message>
-        <location filename="../src/device/webcamdevice.cpp" line="443"/>
+        <location filename="../src/device/webcamdevice.cpp" line="438"/>
         <source>Buffer reinitialization failed</source>
         <translation>緩衝區重新初始化失敗</translation>
     </message>
     <message>
-        <location filename="../src/device/webcamdevice.cpp" line="487"/>
+        <location filename="../src/device/webcamdevice.cpp" line="482"/>
         <source>Failed to enqueue buffer: %1</source>
         <translation>緩衝佇列失敗：%1</translation>
     </message>
     <message>
-        <location filename="../src/device/webcamdevice.cpp" line="517"/>
+        <location filename="../src/device/webcamdevice.cpp" line="512"/>
         <source>Failed to start video stream: %1</source>
         <translation>啟動影片流失敗：%1</translation>
     </message>
     <message>
-        <location filename="../src/device/webcamdevice.cpp" line="717"/>
+        <location filename="../src/device/webcamdevice.cpp" line="712"/>
         <source>Device not initialized or invalid file descriptor</source>
         <translation>設備未初始化或檔案描述符無效</translation>
     </message>
     <message>
-        <location filename="../src/device/webcamdevice.cpp" line="740"/>
+        <location filename="../src/device/webcamdevice.cpp" line="735"/>
         <source>Failed to start video stream, capture failed</source>
         <translation>啟動影片流失敗，擷取失敗</translation>
     </message>
@@ -393,15 +406,15 @@ Scanner functionality will be unavailable.</source>
         <translation type="vanished">獲取圖像幀失敗</translation>
     </message>
     <message>
-        <location filename="../src/device/webcamdevice.cpp" line="842"/>
+        <location filename="../src/device/webcamdevice.cpp" line="837"/>
         <source>Failed to capture valid image, please check camera connection</source>
         <translation>擷取有效圖像失敗，請檢查攝影機連接</translation>
     </message>
     <message>
-        <location filename="../src/device/webcamdevice.cpp" line="649"/>
-        <location filename="../src/device/webcamdevice.cpp" line="650"/>
-        <location filename="../src/device/webcamdevice.cpp" line="791"/>
-        <location filename="../src/device/webcamdevice.cpp" line="792"/>
+        <location filename="../src/device/webcamdevice.cpp" line="644"/>
+        <location filename="../src/device/webcamdevice.cpp" line="645"/>
+        <location filename="../src/device/webcamdevice.cpp" line="786"/>
+        <location filename="../src/device/webcamdevice.cpp" line="787"/>
         <source>Device has been disconnected</source>
         <translation>裝置已斷開連線</translation>
     </message>

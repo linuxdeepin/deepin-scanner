@@ -4,12 +4,12 @@
 <context>
     <name>Application</name>
     <message>
-        <location filename="../src/main.cpp" line="34"/>
+        <location filename="../src/main.cpp" line="37"/>
         <source>Deepin Scanner</source>
         <translation>Deepin Scanner</translation>
     </message>
     <message>
-        <location filename="../src/main.cpp" line="38"/>
+        <location filename="../src/main.cpp" line="41"/>
         <source>Scanner Manager is a scanner tool that supports a variety of scanning devices</source>
         <translation>Scanner Manager ni toola ku scanner ku biyayî bixwezîn ku devîsên scanning berê bixwezîn</translation>
     </message>
@@ -17,7 +17,7 @@
 <context>
     <name>LoadingDialog</name>
     <message>
-        <location filename="../src/ui/loadingdialog.cpp" line="23"/>
+        <location filename="../src/ui/loadingdialog.cpp" line="30"/>
         <source>Loading...</source>
         <translation>Bikarhêne...</translation>
     </message>
@@ -25,17 +25,21 @@
 <context>
     <name>MainWindow</name>
     <message>
-        <location filename="../src/mainwindow.cpp" line="40"/>
+        <location filename="../src/mainwindow.cpp" line="42"/>
         <source>Scanner Manager</source>
         <translation>Scanner Manager</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="96"/>
-        <source>Loading devices...</source>
-        <translation>Bikarhêne devîsên...</translation>
+        <location filename="../src/mainwindow.cpp" line="207"/>
+        <source>Failed to open the device.</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="124"/>
+        <source>Loading devices...</source>
+        <translation type="vanished">Bikarhêne devîsên...</translation>
+    </message>
+    <message>
+        <location filename="../src/mainwindow.cpp" line="174"/>
         <source>Opening device...</source>
         <translation>Bikarhêne devîsê...</translation>
     </message>
@@ -43,95 +47,126 @@
 <context>
     <name>ScanWidget</name>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="68"/>
+        <location filename="../src/ui/scanwidget.cpp" line="91"/>
         <source>Scan Settings</source>
         <translation>Kurîtarên Scan</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="94"/>
+        <location filename="../src/ui/scanwidget.cpp" line="117"/>
         <source>Resolution</source>
         <translation>Kurîtarê Resolusiyan</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="105"/>
+        <location filename="../src/ui/scanwidget.cpp" line="128"/>
         <source>Color Mode</source>
         <translation>Kurîtarê Moda Color</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="116"/>
+        <location filename="../src/ui/scanwidget.cpp" line="139"/>
         <source>Image Format</source>
         <translation>Forma Yan</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="134"/>
+        <location filename="../src/ui/scanwidget.cpp" line="150"/>
+        <source>Paper Size</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/ui/scanwidget.cpp" line="168"/>
         <source>Scan</source>
         <translation>Scan</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="141"/>
+        <location filename="../src/ui/scanwidget.cpp" line="175"/>
         <source>View Scanned Image</source>
         <translation>Dîwizîsî Image</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="155"/>
+        <location filename="../src/ui/scanwidget.cpp" line="189"/>
         <source>Scan history will be shown here</source>
         <translation>Tîrada scan bi heman dîwizîsî</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="202"/>
+        <location filename="../src/ui/scanwidget.cpp" line="237"/>
         <source>Scan Mode</source>
         <translation>Kurîtarê Moda Scan</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="203"/>
+        <location filename="../src/ui/scanwidget.cpp" line="248"/>
+        <location filename="../src/ui/scanwidget.cpp" line="260"/>
+        <location filename="../src/ui/scanwidget.cpp" line="263"/>
         <source>Flatbed</source>
         <translation>Flatbed</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="206"/>
+        <location filename="../src/ui/scanwidget.cpp" line="251"/>
+        <source>ADF</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/ui/scanwidget.cpp" line="254"/>
+        <source>Duplex</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/ui/scanwidget.cpp" line="267"/>
         <source>Video Format</source>
         <translation>Forma Video</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="210"/>
+        <location filename="../src/ui/scanwidget.cpp" line="271"/>
         <source>Color</source>
         <translation>Color</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="210"/>
+        <location filename="../src/ui/scanwidget.cpp" line="271"/>
         <source>Grayscale</source>
         <translation>Grayscale</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="210"/>
+        <location filename="../src/ui/scanwidget.cpp" line="271"/>
         <source>Black White</source>
         <translation>Black White</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="251"/>
+        <location filename="../src/ui/scanwidget.cpp" line="277"/>
+        <source>Auto</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/ui/scanwidget.cpp" line="341"/>
         <source>Device not initialized</source>
         <translation>Devîs ne bixwezîn</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="305"/>
+        <location filename="../src/ui/scanwidget.cpp" line="409"/>
         <source>Initializing preview...</source>
         <translation>Bikarhêne preview...</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="311"/>
+        <location filename="../src/ui/scanwidget.cpp" line="418"/>
         <source>Device preview not available</source>
         <translation>Preview devîs ne bixwezîn</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="336"/>
+        <location filename="../src/ui/scanwidget.cpp" line="454"/>
         <source>No preview image</source>
         <translation>Ne preview image</translation>
+    </message>
+    <message>
+        <location filename="../src/ui/scanwidget.cpp" line="657"/>
+        <source>Scan completed, saved to: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/ui/scanwidget.cpp" line="661"/>
+        <source>Failed to save scan.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
     <name>ScannerDevice</name>
     <message>
-        <location filename="../src/device/scannerdevice.cpp" line="227"/>
         <source>No scanner devices found. Possible solutions:
 1. Ensure scanner is connected and powered on
 2. Run command: sudo gpasswd -a $USER scanner
@@ -139,7 +174,7 @@
 4. Install required driver package: sudo apt-get install libsane-extras
 5. For network scanners, check network configuration
 6. Reconnect USB cable or restart computer</source>
-        <translation>Devîsên scanner ne dîwizîn. Çareserîyan:
+        <translation type="vanished">Devîsên scanner ne dîwizîn. Çareserîyan:
 1. Devîsê scanner bi heman xwezîn û bixwezîn
 2. Hîne komand: sudo gpasswd -a $USER scanner
 3. Restart SANE: sudo service saned restart
@@ -148,75 +183,130 @@
 6. Reconnect kablû USB û restart komputer</translation>
     </message>
     <message>
-        <location filename="../src/device/scannerdevice.cpp" line="364"/>
         <source>Scanner not opened</source>
-        <translation>Scanner ne bixwezîn</translation>
+        <translation type="vanished">Scanner ne bixwezîn</translation>
     </message>
     <message>
-        <location filename="../src/device/scannerdevice.cpp" line="374"/>
         <source>Failed to get scanner parameters: %1</source>
-        <translation>Ne bixwezîn paramețerên scanner: %1</translation>
+        <translation type="vanished">Ne bixwezîn paramețerên scanner: %1</translation>
     </message>
     <message>
-        <location filename="../src/device/scannerdevice.cpp" line="389"/>
         <source>Failed to start scan: %1</source>
-        <translation>Ne bixwezîn scan: %1</translation>
+        <translation type="vanished">Ne bixwezîn scan: %1</translation>
     </message>
     <message>
-        <location filename="../src/device/scannerdevice.cpp" line="901"/>
         <source>Failed to save test image</source>
-        <translation>Ne bixwezîn image</translation>
+        <translation type="vanished">Ne bixwezîn image</translation>
     </message>
     <message>
-        <location filename="../src/device/scannerdevice.cpp" line="150"/>
+        <location filename="../src/device/scannerdevice.cpp" line="53"/>
+        <location filename="../src/device/scannerdevice.cpp" line="129"/>
         <source>Scanner has been disconnected</source>
         <translation>Skener hat qutkirin</translation>
+    </message>
+    <message>
+        <location filename="../src/device/scannerdevice.cpp" line="144"/>
+        <source>A scan is already in progress.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/device/scannerdevice.cpp" line="327"/>
+        <source>Failed to load scanned image from temp file.</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>ScannerWorker</name>
+    <message>
+        <location filename="../src/device/scannerdevice.cpp" line="461"/>
+        <source>Failed to get device list: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/device/scannerdevice.cpp" line="577"/>
+        <source>Failed to open SANE device &apos;%1&apos;: %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/device/scannerdevice.cpp" line="736"/>
+        <source>Scanner not opened</source>
+        <translation type="unfinished">Scanner ne bixwezîn</translation>
+    </message>
+    <message>
+        <location filename="../src/device/scannerdevice.cpp" line="752"/>
+        <source>Failed to open SANE device &apos;%1&apos;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/device/scannerdevice.cpp" line="778"/>
+        <source>Failed to start scan: %1</source>
+        <translation type="unfinished">Ne bixwezîn scan: %1</translation>
+    </message>
+    <message>
+        <location filename="../src/device/scannerdevice.cpp" line="794"/>
+        <source>Failed to open temporary output file.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/device/scannerdevice.cpp" line="810"/>
+        <source>Scan canceled by user</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/device/scannerdevice.cpp" line="816"/>
+        <source>Scan failed during read: %1</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
     <name>ScannersWidget</name>
     <message>
-        <location filename="../src/ui/scannerswidget.cpp" line="29"/>
+        <location filename="../src/ui/scannerswidget.cpp" line="48"/>
         <source>Scanner Devices</source>
         <translation>Devîsên Scanner</translation>
     </message>
     <message>
-        <location filename="../src/ui/scannerswidget.cpp" line="72"/>
+        <location filename="../src/ui/scannerswidget.cpp" line="160"/>
         <source>Scanner</source>
         <translation>Scanner</translation>
     </message>
     <message>
-        <location filename="../src/ui/scannerswidget.cpp" line="144"/>
+        <location filename="../src/ui/scannerswidget.cpp" line="237"/>
         <source>Idle</source>
         <translation>Kuwezîn</translation>
     </message>
     <message>
-        <location filename="../src/ui/scannerswidget.cpp" line="78"/>
+        <location filename="../src/ui/scannerswidget.cpp" line="164"/>
         <source>Webcam</source>
         <translation>Webcam</translation>
     </message>
     <message>
-        <location filename="../src/ui/scannerswidget.cpp" line="83"/>
+        <location filename="../src/ui/scannerswidget.cpp" line="65"/>
+        <source>Loading devices...</source>
+        <translation type="unfinished">Bikarhêne devîsên...</translation>
+    </message>
+    <message>
+        <location filename="../src/ui/scannerswidget.cpp" line="171"/>
         <source>No devices found</source>
         <translation>Hezat dîwankirin</translation>
     </message>
     <message>
-        <location filename="../src/ui/scannerswidget.cpp" line="152"/>
+        <location filename="../src/ui/scannerswidget.cpp" line="245"/>
         <source>Model: %1</source>
         <translation>Model: %1</translation>
     </message>
     <message>
-        <location filename="../src/ui/scannerswidget.cpp" line="153"/>
+        <location filename="../src/ui/scannerswidget.cpp" line="246"/>
         <source>Status: %1</source>
         <translation>Stat: %1</translation>
     </message>
     <message>
-        <location filename="../src/ui/scannerswidget.cpp" line="128"/>
+        <location filename="../src/ui/scannerswidget.cpp" line="221"/>
         <source>Scan</source>
         <translation>Bekan</translation>
     </message>
     <message>
-        <location filename="../src/ui/scannerswidget.cpp" line="148"/>
+        <location filename="../src/ui/scannerswidget.cpp" line="241"/>
         <source>Offline</source>
         <translation>Offline</translation>
     </message>
@@ -224,72 +314,83 @@
 <context>
     <name>WebcamDevice</name>
     <message>
-        <location filename="../src/device/webcamdevice.cpp" line="264"/>
         <source>Cannot get device path, cannot set resolution</source>
-        <translation>Dîwankirinê dêwazîn, rezolûsyona ne dêwazîn</translation>
+        <translation type="vanished">Dîwankirinê dêwazîn, rezolûsyona ne dêwazîn</translation>
     </message>
     <message>
-        <location filename="../src/device/webcamdevice.cpp" line="273"/>
         <source>Failed to reopen device</source>
-        <translation>Dîwankirinê ne dêwazîn</translation>
+        <translation type="vanished">Dîwankirinê ne dêwazîn</translation>
     </message>
     <message>
-        <location filename="../src/device/webcamdevice.cpp" line="307"/>
+        <location filename="../src/device/webcamdevice.cpp" line="263"/>
+        <source>Device not open, cannot set resolution</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/device/webcamdevice.cpp" line="311"/>
+        <location filename="../src/device/webcamdevice.cpp" line="326"/>
         <source>Failed to set requested resolution</source>
         <translation>Rezolûsyona dêwazîn ne dêwazîn</translation>
     </message>
     <message>
-        <location filename="../src/device/webcamdevice.cpp" line="320"/>
+        <location filename="../src/device/webcamdevice.cpp" line="344"/>
         <source>Memory mapping failed</source>
         <translation>Kopîya xatîya hîzîn ne dêwazîn</translation>
     </message>
     <message>
-        <location filename="../src/device/webcamdevice.cpp" line="360"/>
+        <location filename="../src/device/webcamdevice.cpp" line="353"/>
+        <source>Failed to restart stream after resolution change</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/device/webcamdevice.cpp" line="394"/>
         <source>Device not properly initialized</source>
         <translation>Dîwankirinê ne dêwazîn</translation>
     </message>
     <message>
-        <location filename="../src/device/webcamdevice.cpp" line="390"/>
+        <location filename="../src/device/webcamdevice.cpp" line="422"/>
         <source>Buffer initialization failed</source>
         <translation>Bufferê ne dêwazîn</translation>
     </message>
     <message>
-        <location filename="../src/device/webcamdevice.cpp" line="406"/>
+        <location filename="../src/device/webcamdevice.cpp" line="438"/>
         <source>Buffer reinitialization failed</source>
         <translation>Bufferê ne dêwazîn</translation>
     </message>
     <message>
-        <location filename="../src/device/webcamdevice.cpp" line="437"/>
+        <location filename="../src/device/webcamdevice.cpp" line="482"/>
         <source>Failed to enqueue buffer: %1</source>
         <translation>Bufferê ne dêwazîn: %1</translation>
     </message>
     <message>
-        <location filename="../src/device/webcamdevice.cpp" line="448"/>
+        <location filename="../src/device/webcamdevice.cpp" line="512"/>
         <source>Failed to start video stream: %1</source>
         <translation>Video streamê ne dêwazîn: %1</translation>
     </message>
     <message>
-        <location filename="../src/device/webcamdevice.cpp" line="539"/>
+        <location filename="../src/device/webcamdevice.cpp" line="712"/>
         <source>Device not initialized or invalid file descriptor</source>
         <translation>Dîwankirinê ne dêwazîn yê ya xilatî</translation>
     </message>
     <message>
-        <location filename="../src/device/webcamdevice.cpp" line="559"/>
+        <location filename="../src/device/webcamdevice.cpp" line="735"/>
         <source>Failed to start video stream, capture failed</source>
         <translation>Video streamê ne dêwazîn, dêwazîn ne dêwazîn</translation>
     </message>
     <message>
-        <location filename="../src/device/webcamdevice.cpp" line="600"/>
         <source>Failed to get image frame</source>
-        <translation>Kopîya navnî ya wê ne dêwazîn</translation>
+        <translation type="vanished">Kopîya navnî ya wê ne dêwazîn</translation>
     </message>
     <message>
-        <location filename="../src/device/webcamdevice.cpp" line="654"/>
+        <location filename="../src/device/webcamdevice.cpp" line="837"/>
         <source>Failed to capture valid image, please check camera connection</source>
         <translation>Kopîya navnî ya wê ne dêwazîn, dêwazîn qeyd bike dêwazîn</translation>
     </message>
     <message>
-        <location filename="../src/device/webcamdevice.cpp" line="543"/>
+        <location filename="../src/device/webcamdevice.cpp" line="644"/>
+        <location filename="../src/device/webcamdevice.cpp" line="645"/>
+        <location filename="../src/device/webcamdevice.cpp" line="786"/>
+        <location filename="../src/device/webcamdevice.cpp" line="787"/>
         <source>Device has been disconnected</source>
         <translation>Cîhaz hat qutkirin</translation>
     </message>

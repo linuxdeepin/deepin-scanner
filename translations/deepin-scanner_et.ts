@@ -4,12 +4,12 @@
 <context>
     <name>Application</name>
     <message>
-        <location filename="../src/main.cpp" line="34"/>
+        <location filename="../src/main.cpp" line="37"/>
         <source>Deepin Scanner</source>
         <translation>Deepin Scanner</translation>
     </message>
     <message>
-        <location filename="../src/main.cpp" line="38"/>
+        <location filename="../src/main.cpp" line="41"/>
         <source>Scanner Manager is a scanner tool that supports a variety of scanning devices</source>
         <translation>Scanner Manager on on laulab kujundus, mis toetab mitmeid skaneerimis seadmeid</translation>
     </message>
@@ -17,7 +17,7 @@
 <context>
     <name>LoadingDialog</name>
     <message>
-        <location filename="../src/ui/loadingdialog.cpp" line="23"/>
+        <location filename="../src/ui/loadingdialog.cpp" line="30"/>
         <source>Loading...</source>
         <translation>Laadimisel...</translation>
     </message>
@@ -25,17 +25,21 @@
 <context>
     <name>MainWindow</name>
     <message>
-        <location filename="../src/mainwindow.cpp" line="40"/>
+        <location filename="../src/mainwindow.cpp" line="42"/>
         <source>Scanner Manager</source>
         <translation>Scanner Manager</translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="96"/>
-        <source>Loading devices...</source>
-        <translation>Laadimisel seadmeid...</translation>
+        <location filename="../src/mainwindow.cpp" line="207"/>
+        <source>Failed to open the device.</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/mainwindow.cpp" line="124"/>
+        <source>Loading devices...</source>
+        <translation type="vanished">Laadimisel seadmeid...</translation>
+    </message>
+    <message>
+        <location filename="../src/mainwindow.cpp" line="174"/>
         <source>Opening device...</source>
         <translation>Ava seade...</translation>
     </message>
@@ -43,95 +47,126 @@
 <context>
     <name>ScanWidget</name>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="68"/>
+        <location filename="../src/ui/scanwidget.cpp" line="91"/>
         <source>Scan Settings</source>
         <translation>Skaneerimise seadistused</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="94"/>
+        <location filename="../src/ui/scanwidget.cpp" line="117"/>
         <source>Resolution</source>
         <translation>Lahendus</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="105"/>
+        <location filename="../src/ui/scanwidget.cpp" line="128"/>
         <source>Color Mode</source>
         <translation>Värvusrežiim</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="116"/>
+        <location filename="../src/ui/scanwidget.cpp" line="139"/>
         <source>Image Format</source>
         <translation>Pildifaili vorming</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="134"/>
+        <location filename="../src/ui/scanwidget.cpp" line="150"/>
+        <source>Paper Size</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/ui/scanwidget.cpp" line="168"/>
         <source>Scan</source>
         <translation>Skaneeri</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="141"/>
+        <location filename="../src/ui/scanwidget.cpp" line="175"/>
         <source>View Scanned Image</source>
         <translation>Vaata skaneeritud pilti</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="155"/>
+        <location filename="../src/ui/scanwidget.cpp" line="189"/>
         <source>Scan history will be shown here</source>
         <translation>Skaneerimise ajalugu kuvatakse siin</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="202"/>
+        <location filename="../src/ui/scanwidget.cpp" line="237"/>
         <source>Scan Mode</source>
         <translation>Skaneerimisrežiim</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="203"/>
+        <location filename="../src/ui/scanwidget.cpp" line="248"/>
+        <location filename="../src/ui/scanwidget.cpp" line="260"/>
+        <location filename="../src/ui/scanwidget.cpp" line="263"/>
         <source>Flatbed</source>
         <translation>Plaat</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="206"/>
+        <location filename="../src/ui/scanwidget.cpp" line="251"/>
+        <source>ADF</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/ui/scanwidget.cpp" line="254"/>
+        <source>Duplex</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/ui/scanwidget.cpp" line="267"/>
         <source>Video Format</source>
         <translation>Video vorming</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="210"/>
+        <location filename="../src/ui/scanwidget.cpp" line="271"/>
         <source>Color</source>
         <translation>Värvus</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="210"/>
+        <location filename="../src/ui/scanwidget.cpp" line="271"/>
         <source>Grayscale</source>
         <translation>Hüppuvärvus</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="210"/>
+        <location filename="../src/ui/scanwidget.cpp" line="271"/>
         <source>Black White</source>
         <translation>Must valge</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="251"/>
+        <location filename="../src/ui/scanwidget.cpp" line="277"/>
+        <source>Auto</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/ui/scanwidget.cpp" line="341"/>
         <source>Device not initialized</source>
         <translation>Seade pole initsialiseeritud</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="305"/>
+        <location filename="../src/ui/scanwidget.cpp" line="409"/>
         <source>Initializing preview...</source>
         <translation>Päringu initsialiseerimisel...</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="311"/>
+        <location filename="../src/ui/scanwidget.cpp" line="418"/>
         <source>Device preview not available</source>
         <translation>Seade pole nähtav</translation>
     </message>
     <message>
-        <location filename="../src/ui/scanwidget.cpp" line="336"/>
+        <location filename="../src/ui/scanwidget.cpp" line="454"/>
         <source>No preview image</source>
         <translation>Päringu pilti pole</translation>
+    </message>
+    <message>
+        <location filename="../src/ui/scanwidget.cpp" line="657"/>
+        <source>Scan completed, saved to: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/ui/scanwidget.cpp" line="661"/>
+        <source>Failed to save scan.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
     <name>ScannerDevice</name>
     <message>
-        <location filename="../src/device/scannerdevice.cpp" line="227"/>
         <source>No scanner devices found. Possible solutions:
 1. Ensure scanner is connected and powered on
 2. Run command: sudo gpasswd -a $USER scanner
@@ -139,7 +174,7 @@
 4. Install required driver package: sudo apt-get install libsane-extras
 5. For network scanners, check network configuration
 6. Reconnect USB cable or restart computer</source>
-        <translation>Skaneerimise seadmeid ei leitud. Võimalikud lahendused:
+        <translation type="vanished">Skaneerimise seadmeid ei leitud. Võimalikud lahendused:
 1. Kontrolli, et skaneer on ühendatud ja toitesüsteem on sisse lülitatud
 2. Käivita käsk: sudo gpasswd -a $USER scanner
 3. Tühista SANE: sudo service saned restart
@@ -148,75 +183,130 @@
 6. Ühenda USB kabel uuesti või restarti arvutit</translation>
     </message>
     <message>
-        <location filename="../src/device/scannerdevice.cpp" line="364"/>
         <source>Scanner not opened</source>
-        <translation>Skaneerimis seade pole avatud</translation>
+        <translation type="vanished">Skaneerimis seade pole avatud</translation>
     </message>
     <message>
-        <location filename="../src/device/scannerdevice.cpp" line="374"/>
         <source>Failed to get scanner parameters: %1</source>
-        <translation>Skaneerimisparameetrid ei saa saada: %1</translation>
+        <translation type="vanished">Skaneerimisparameetrid ei saa saada: %1</translation>
     </message>
     <message>
-        <location filename="../src/device/scannerdevice.cpp" line="389"/>
         <source>Failed to start scan: %1</source>
-        <translation>Skaneerimine ei õnnestunud: %1</translation>
+        <translation type="vanished">Skaneerimine ei õnnestunud: %1</translation>
     </message>
     <message>
-        <location filename="../src/device/scannerdevice.cpp" line="901"/>
         <source>Failed to save test image</source>
-        <translation>Testpildi salvestamine ebaõnnestus</translation>
+        <translation type="vanished">Testpildi salvestamine ebaõnnestus</translation>
     </message>
     <message>
-        <location filename="../src/device/scannerdevice.cpp" line="150"/>
+        <location filename="../src/device/scannerdevice.cpp" line="53"/>
+        <location filename="../src/device/scannerdevice.cpp" line="129"/>
         <source>Scanner has been disconnected</source>
         <translation>Skanner on lahti ühendatud</translation>
+    </message>
+    <message>
+        <location filename="../src/device/scannerdevice.cpp" line="144"/>
+        <source>A scan is already in progress.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/device/scannerdevice.cpp" line="327"/>
+        <source>Failed to load scanned image from temp file.</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>ScannerWorker</name>
+    <message>
+        <location filename="../src/device/scannerdevice.cpp" line="461"/>
+        <source>Failed to get device list: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/device/scannerdevice.cpp" line="577"/>
+        <source>Failed to open SANE device &apos;%1&apos;: %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/device/scannerdevice.cpp" line="736"/>
+        <source>Scanner not opened</source>
+        <translation type="unfinished">Skaneerimis seade pole avatud</translation>
+    </message>
+    <message>
+        <location filename="../src/device/scannerdevice.cpp" line="752"/>
+        <source>Failed to open SANE device &apos;%1&apos;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/device/scannerdevice.cpp" line="778"/>
+        <source>Failed to start scan: %1</source>
+        <translation type="unfinished">Skaneerimine ei õnnestunud: %1</translation>
+    </message>
+    <message>
+        <location filename="../src/device/scannerdevice.cpp" line="794"/>
+        <source>Failed to open temporary output file.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/device/scannerdevice.cpp" line="810"/>
+        <source>Scan canceled by user</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/device/scannerdevice.cpp" line="816"/>
+        <source>Scan failed during read: %1</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
     <name>ScannersWidget</name>
     <message>
-        <location filename="../src/ui/scannerswidget.cpp" line="29"/>
+        <location filename="../src/ui/scannerswidget.cpp" line="48"/>
         <source>Scanner Devices</source>
         <translation>Skaneerimise seadmed</translation>
     </message>
     <message>
-        <location filename="../src/ui/scannerswidget.cpp" line="72"/>
+        <location filename="../src/ui/scannerswidget.cpp" line="160"/>
         <source>Scanner</source>
         <translation>Skaneer</translation>
     </message>
     <message>
-        <location filename="../src/ui/scannerswidget.cpp" line="144"/>
+        <location filename="../src/ui/scannerswidget.cpp" line="237"/>
         <source>Idle</source>
         <translation>Kütta</translation>
     </message>
     <message>
-        <location filename="../src/ui/scannerswidget.cpp" line="78"/>
+        <location filename="../src/ui/scannerswidget.cpp" line="164"/>
         <source>Webcam</source>
         <translation>Webkamera</translation>
     </message>
     <message>
-        <location filename="../src/ui/scannerswidget.cpp" line="83"/>
+        <location filename="../src/ui/scannerswidget.cpp" line="65"/>
+        <source>Loading devices...</source>
+        <translation type="unfinished">Laadimisel seadmeid...</translation>
+    </message>
+    <message>
+        <location filename="../src/ui/scannerswidget.cpp" line="171"/>
         <source>No devices found</source>
         <translation>Seadmed ei leiduta</translation>
     </message>
     <message>
-        <location filename="../src/ui/scannerswidget.cpp" line="152"/>
+        <location filename="../src/ui/scannerswidget.cpp" line="245"/>
         <source>Model: %1</source>
         <translation>Mudel: %1</translation>
     </message>
     <message>
-        <location filename="../src/ui/scannerswidget.cpp" line="153"/>
+        <location filename="../src/ui/scannerswidget.cpp" line="246"/>
         <source>Status: %1</source>
         <translation>Staatus: %1</translation>
     </message>
     <message>
-        <location filename="../src/ui/scannerswidget.cpp" line="128"/>
+        <location filename="../src/ui/scannerswidget.cpp" line="221"/>
         <source>Scan</source>
         <translation>Skaneerimine</translation>
     </message>
     <message>
-        <location filename="../src/ui/scannerswidget.cpp" line="148"/>
+        <location filename="../src/ui/scannerswidget.cpp" line="241"/>
         <source>Offline</source>
         <translation>Offline</translation>
     </message>
@@ -224,72 +314,83 @@
 <context>
     <name>WebcamDevice</name>
     <message>
-        <location filename="../src/device/webcamdevice.cpp" line="264"/>
         <source>Cannot get device path, cannot set resolution</source>
-        <translation>Seadme tee saamiseks ei õnnestunud, resolutsiooni seadmine ei ole võimalik</translation>
+        <translation type="vanished">Seadme tee saamiseks ei õnnestunud, resolutsiooni seadmine ei ole võimalik</translation>
     </message>
     <message>
-        <location filename="../src/device/webcamdevice.cpp" line="273"/>
         <source>Failed to reopen device</source>
-        <translation>Seadme taasavaamiseks ebaõnnestus</translation>
+        <translation type="vanished">Seadme taasavaamiseks ebaõnnestus</translation>
     </message>
     <message>
-        <location filename="../src/device/webcamdevice.cpp" line="307"/>
+        <location filename="../src/device/webcamdevice.cpp" line="263"/>
+        <source>Device not open, cannot set resolution</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/device/webcamdevice.cpp" line="311"/>
+        <location filename="../src/device/webcamdevice.cpp" line="326"/>
         <source>Failed to set requested resolution</source>
         <translation>Päringuks esitatud resolutsiooni seadmine ebaõnnestus</translation>
     </message>
     <message>
-        <location filename="../src/device/webcamdevice.cpp" line="320"/>
+        <location filename="../src/device/webcamdevice.cpp" line="344"/>
         <source>Memory mapping failed</source>
         <translation>Mälu kuvamiseks ebaõnnestus</translation>
     </message>
     <message>
-        <location filename="../src/device/webcamdevice.cpp" line="360"/>
+        <location filename="../src/device/webcamdevice.cpp" line="353"/>
+        <source>Failed to restart stream after resolution change</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/device/webcamdevice.cpp" line="394"/>
         <source>Device not properly initialized</source>
         <translation>Seade ei ole korrektselt initsialiseeritud</translation>
     </message>
     <message>
-        <location filename="../src/device/webcamdevice.cpp" line="390"/>
+        <location filename="../src/device/webcamdevice.cpp" line="422"/>
         <source>Buffer initialization failed</source>
         <translation>Puhveri initsialiseerimiseks ebaõnnestus</translation>
     </message>
     <message>
-        <location filename="../src/device/webcamdevice.cpp" line="406"/>
+        <location filename="../src/device/webcamdevice.cpp" line="438"/>
         <source>Buffer reinitialization failed</source>
         <translation>Puhveri taas-initsialiseerimiseks ebaõnnestus</translation>
     </message>
     <message>
-        <location filename="../src/device/webcamdevice.cpp" line="437"/>
+        <location filename="../src/device/webcamdevice.cpp" line="482"/>
         <source>Failed to enqueue buffer: %1</source>
         <translation>Puhveri järjekorrasse kandmiseks ebaõnnestus: %1</translation>
     </message>
     <message>
-        <location filename="../src/device/webcamdevice.cpp" line="448"/>
+        <location filename="../src/device/webcamdevice.cpp" line="512"/>
         <source>Failed to start video stream: %1</source>
         <translation>Video vooluks esitamiseks ebaõnnestus: %1</translation>
     </message>
     <message>
-        <location filename="../src/device/webcamdevice.cpp" line="539"/>
+        <location filename="../src/device/webcamdevice.cpp" line="712"/>
         <source>Device not initialized or invalid file descriptor</source>
         <translation>Seade ei ole initsialiseeritud või vigane faili kirjeldaja</translation>
     </message>
     <message>
-        <location filename="../src/device/webcamdevice.cpp" line="559"/>
+        <location filename="../src/device/webcamdevice.cpp" line="735"/>
         <source>Failed to start video stream, capture failed</source>
         <translation>Video vooluks esitamiseks ebaõnnestus, kujutis loomine ebaõnnestus</translation>
     </message>
     <message>
-        <location filename="../src/device/webcamdevice.cpp" line="600"/>
         <source>Failed to get image frame</source>
-        <translation>Pildi raamme saamiseks ebaõnnestus</translation>
+        <translation type="vanished">Pildi raamme saamiseks ebaõnnestus</translation>
     </message>
     <message>
-        <location filename="../src/device/webcamdevice.cpp" line="654"/>
+        <location filename="../src/device/webcamdevice.cpp" line="837"/>
         <source>Failed to capture valid image, please check camera connection</source>
         <translation>Korralikku pilti kujutamiseks ebaõnnestus, kontrollige kamera ühendust</translation>
     </message>
     <message>
-        <location filename="../src/device/webcamdevice.cpp" line="543"/>
+        <location filename="../src/device/webcamdevice.cpp" line="644"/>
+        <location filename="../src/device/webcamdevice.cpp" line="645"/>
+        <location filename="../src/device/webcamdevice.cpp" line="786"/>
+        <location filename="../src/device/webcamdevice.cpp" line="787"/>
         <source>Device has been disconnected</source>
         <translation>Seade on lahti ühendatud</translation>
     </message>
