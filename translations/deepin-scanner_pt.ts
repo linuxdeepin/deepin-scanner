@@ -32,7 +32,7 @@
     <message>
         <location filename="../src/mainwindow.cpp" line="207"/>
         <source>Failed to open the device.</source>
-        <translation type="unfinished"></translation>
+        <translation>Não foi possível abrir o dispositivo.</translation>
     </message>
     <message>
         <source>Loading devices...</source>
@@ -101,12 +101,12 @@
     <message>
         <location filename="../src/ui/scanwidget.cpp" line="251"/>
         <source>ADF</source>
-        <translation type="unfinished"></translation>
+        <translation>ADF</translation>
     </message>
     <message>
         <location filename="../src/ui/scanwidget.cpp" line="254"/>
         <source>Duplex</source>
-        <translation type="unfinished"></translation>
+        <translation>Duplex</translation>
     </message>
     <message>
         <location filename="../src/ui/scanwidget.cpp" line="267"/>
@@ -156,12 +156,12 @@
     <message>
         <location filename="../src/ui/scanwidget.cpp" line="657"/>
         <source>Scan completed, saved to: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Digitalização concluída, guardada em: %1</translation>
     </message>
     <message>
         <location filename="../src/ui/scanwidget.cpp" line="661"/>
         <source>Failed to save scan.</source>
-        <translation type="unfinished"></translation>
+        <translation>Não foi possível guardar a digitalização.</translation>
     </message>
 </context>
 <context>
@@ -220,7 +220,7 @@
     <message>
         <location filename="../src/device/scannerdevice.cpp" line="461"/>
         <source>Failed to get device list: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Não foi possível obter a lista de dispositivos: %1</translation>
     </message>
     <message>
         <location filename="../src/device/scannerdevice.cpp" line="577"/>
@@ -235,7 +235,7 @@
     <message>
         <location filename="../src/device/scannerdevice.cpp" line="752"/>
         <source>Failed to open SANE device &apos;%1&apos;</source>
-        <translation type="unfinished"></translation>
+        <translation>Não foi possível abrir o dispositivo SANE '%1'</translation>
     </message>
     <message>
         <location filename="../src/device/scannerdevice.cpp" line="778"/>
@@ -283,7 +283,7 @@
     <message>
         <location filename="../src/ui/scannerswidget.cpp" line="65"/>
         <source>Loading devices...</source>
-        <translation type="unfinished">Carregando dispositivos...</translation>
+        <translation>Carregando dispositivos...</translation>
     </message>
     <message>
         <location filename="../src/ui/scannerswidget.cpp" line="171"/>
@@ -324,7 +324,7 @@
     <message>
         <location filename="../src/device/webcamdevice.cpp" line="263"/>
         <source>Device not open, cannot set resolution</source>
-        <translation type="unfinished"></translation>
+        <translation>O dispositivo não está aberto, não é possível definir a resolução</translation>
     </message>
     <message>
         <location filename="../src/device/webcamdevice.cpp" line="311"/>
@@ -340,7 +340,7 @@
     <message>
         <location filename="../src/device/webcamdevice.cpp" line="353"/>
         <source>Failed to restart stream after resolution change</source>
-        <translation type="unfinished"></translation>
+        <translation>Não foi possível reiniciar o fluxo após alterar a resolução</translation>
     </message>
     <message>
         <location filename="../src/device/webcamdevice.cpp" line="394"/>

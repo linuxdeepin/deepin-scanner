@@ -32,7 +32,7 @@
     <message>
         <location filename="../src/mainwindow.cpp" line="207"/>
         <source>Failed to open the device.</source>
-        <translation type="unfinished"></translation>
+        <translation>Otevření zařízení se nezdařilo.</translation>
     </message>
     <message>
         <source>Loading devices...</source>
@@ -69,7 +69,7 @@
     <message>
         <location filename="../src/ui/scanwidget.cpp" line="150"/>
         <source>Paper Size</source>
-        <translation type="unfinished"></translation>
+        <translation>Formát papíru</translation>
     </message>
     <message>
         <location filename="../src/ui/scanwidget.cpp" line="168"/>
@@ -101,12 +101,12 @@
     <message>
         <location filename="../src/ui/scanwidget.cpp" line="251"/>
         <source>ADF</source>
-        <translation type="unfinished"></translation>
+        <translation>automatický podavač</translation>
     </message>
     <message>
         <location filename="../src/ui/scanwidget.cpp" line="254"/>
         <source>Duplex</source>
-        <translation type="unfinished"></translation>
+        <translation>Duplexní</translation>
     </message>
     <message>
         <location filename="../src/ui/scanwidget.cpp" line="267"/>
@@ -131,7 +131,7 @@
     <message>
         <location filename="../src/ui/scanwidget.cpp" line="277"/>
         <source>Auto</source>
-        <translation type="unfinished"></translation>
+        <translation>Automaticky</translation>
     </message>
     <message>
         <location filename="../src/ui/scanwidget.cpp" line="341"/>
@@ -156,12 +156,12 @@
     <message>
         <location filename="../src/ui/scanwidget.cpp" line="657"/>
         <source>Scan completed, saved to: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Skenování dokončeno, uloženo do: %1</translation>
     </message>
     <message>
         <location filename="../src/ui/scanwidget.cpp" line="661"/>
         <source>Failed to save scan.</source>
-        <translation type="unfinished"></translation>
+        <translation>Uložení se nezdařilo</translation>
     </message>
 </context>
 <context>
@@ -207,12 +207,12 @@
     <message>
         <location filename="../src/device/scannerdevice.cpp" line="144"/>
         <source>A scan is already in progress.</source>
-        <translation type="unfinished"></translation>
+        <translation>Skenování již probíhá.</translation>
     </message>
     <message>
         <location filename="../src/device/scannerdevice.cpp" line="327"/>
         <source>Failed to load scanned image from temp file.</source>
-        <translation type="unfinished"></translation>
+        <translation>Načtení naskenovaného obrázku z dočasného souboru se nezdařilo.</translation>
     </message>
 </context>
 <context>
@@ -220,42 +220,42 @@
     <message>
         <location filename="../src/device/scannerdevice.cpp" line="461"/>
         <source>Failed to get device list: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Načtení seznamu zařízení se nezdařilo: %1</translation>
     </message>
     <message>
         <location filename="../src/device/scannerdevice.cpp" line="577"/>
         <source>Failed to open SANE device &apos;%1&apos;: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Otevření zařízení SANE „%1“ se nezdařilo: %2</translation>
     </message>
     <message>
         <location filename="../src/device/scannerdevice.cpp" line="736"/>
         <source>Scanner not opened</source>
-        <translation type="unfinished">Skenery nejsou otevřeny</translation>
+        <translation>Skenery nejsou otevřeny</translation>
     </message>
     <message>
         <location filename="../src/device/scannerdevice.cpp" line="752"/>
         <source>Failed to open SANE device &apos;%1&apos;</source>
-        <translation type="unfinished"></translation>
+        <translation>Otevření zařízení SANE „%1“ se nezdařilo</translation>
     </message>
     <message>
         <location filename="../src/device/scannerdevice.cpp" line="778"/>
         <source>Failed to start scan: %1</source>
-        <translation type="unfinished">Selhalo spuštění skenování: %1</translation>
+        <translation>Selhalo spuštění skenování: %1</translation>
     </message>
     <message>
         <location filename="../src/device/scannerdevice.cpp" line="794"/>
         <source>Failed to open temporary output file.</source>
-        <translation type="unfinished"></translation>
+        <translation>Složka pro uložení informací o torrentu:</translation>
     </message>
     <message>
         <location filename="../src/device/scannerdevice.cpp" line="810"/>
         <source>Scan canceled by user</source>
-        <translation type="unfinished"></translation>
+        <translation>Zrušeno uživatelem</translation>
     </message>
     <message>
         <location filename="../src/device/scannerdevice.cpp" line="816"/>
         <source>Scan failed during read: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Skenování selhalo během čtení: %1</translation>
     </message>
 </context>
 <context>
@@ -283,7 +283,7 @@
     <message>
         <location filename="../src/ui/scannerswidget.cpp" line="65"/>
         <source>Loading devices...</source>
-        <translation type="unfinished">Načítání zařízení...</translation>
+        <translation>Načítání zařízení...</translation>
     </message>
     <message>
         <location filename="../src/ui/scannerswidget.cpp" line="171"/>
@@ -324,7 +324,7 @@
     <message>
         <location filename="../src/device/webcamdevice.cpp" line="263"/>
         <source>Device not open, cannot set resolution</source>
-        <translation type="unfinished"></translation>
+        <translation>Zařízení není otevřeno, nelze nastavit rozlišení</translation>
     </message>
     <message>
         <location filename="../src/device/webcamdevice.cpp" line="311"/>
@@ -340,7 +340,7 @@
     <message>
         <location filename="../src/device/webcamdevice.cpp" line="353"/>
         <source>Failed to restart stream after resolution change</source>
-        <translation type="unfinished"></translation>
+        <translation>Restartování streamu po změně rozlišení se nezdařilo</translation>
     </message>
     <message>
         <location filename="../src/device/webcamdevice.cpp" line="394"/>
