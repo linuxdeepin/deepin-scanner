@@ -32,7 +32,7 @@
     <message>
         <location filename="../src/mainwindow.cpp" line="207"/>
         <source>Failed to open the device.</source>
-        <translation type="unfinished"></translation>
+        <translation>ເປີດອຸປະກອນບໍ່ສຳເລັດ.</translation>
     </message>
     <message>
         <source>Loading devices...</source>
@@ -69,7 +69,7 @@
     <message>
         <location filename="../src/ui/scanwidget.cpp" line="150"/>
         <source>Paper Size</source>
-        <translation type="unfinished"></translation>
+        <translation>ຂະໜາດເຈ້ຍ</translation>
     </message>
     <message>
         <location filename="../src/ui/scanwidget.cpp" line="168"/>
@@ -101,12 +101,12 @@
     <message>
         <location filename="../src/ui/scanwidget.cpp" line="251"/>
         <source>ADF</source>
-        <translation type="unfinished"></translation>
+        <translation>ADF</translation>
     </message>
     <message>
         <location filename="../src/ui/scanwidget.cpp" line="254"/>
         <source>Duplex</source>
-        <translation type="unfinished"></translation>
+        <translation>Duplex</translation>
     </message>
     <message>
         <location filename="../src/ui/scanwidget.cpp" line="267"/>
@@ -131,7 +131,7 @@
     <message>
         <location filename="../src/ui/scanwidget.cpp" line="277"/>
         <source>Auto</source>
-        <translation type="unfinished"></translation>
+        <translation>ອັດຕະໂນມັດ</translation>
     </message>
     <message>
         <location filename="../src/ui/scanwidget.cpp" line="341"/>
@@ -156,12 +156,12 @@
     <message>
         <location filename="../src/ui/scanwidget.cpp" line="657"/>
         <source>Scan completed, saved to: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>ສະແກນສຳເລັດແລ້ວ, ບັນທຶກໄວ້ທີ່: %1</translation>
     </message>
     <message>
         <location filename="../src/ui/scanwidget.cpp" line="661"/>
         <source>Failed to save scan.</source>
-        <translation type="unfinished"></translation>
+        <translation>ບັນທຶກການສະແກນບໍ່ສຳເລັດ.</translation>
     </message>
 </context>
 <context>
@@ -196,7 +196,7 @@
     </message>
     <message>
         <source>Failed to save test image</source>
-        <translation type="vanished">ບໍ່ສາມາດບັນທຶກຮູບທດສອບ: %1</translation>
+        <translation>ບໍ່ສາມາດບັນທຶກຮູບທົດສອບໄດ້</translation>
     </message>
     <message>
         <location filename="../src/device/scannerdevice.cpp" line="53"/>
@@ -207,12 +207,12 @@
     <message>
         <location filename="../src/device/scannerdevice.cpp" line="144"/>
         <source>A scan is already in progress.</source>
-        <translation type="unfinished"></translation>
+        <translation>ການສະແກນກຳລັງດຳເນີນຢູ່ແລ້ວ.</translation>
     </message>
     <message>
         <location filename="../src/device/scannerdevice.cpp" line="327"/>
         <source>Failed to load scanned image from temp file.</source>
-        <translation type="unfinished"></translation>
+        <translation>ໂຫຼດຮູບພາບທີ່ສະແກນຈາກໄຟລ໌ຊົ່ວຄາວບໍ່ສຳເລັດ.</translation>
     </message>
 </context>
 <context>
@@ -220,42 +220,42 @@
     <message>
         <location filename="../src/device/scannerdevice.cpp" line="461"/>
         <source>Failed to get device list: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>ດຶງລາຍຊື່ອຸປະກອນບໍ່ສຳເລັດ: %1</translation>
     </message>
     <message>
         <location filename="../src/device/scannerdevice.cpp" line="577"/>
         <source>Failed to open SANE device &apos;%1&apos;: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>ເປີດອຸປະກອນ SANE '%1' ບໍ່ສຳເລັດ: %2</translation>
     </message>
     <message>
         <location filename="../src/device/scannerdevice.cpp" line="736"/>
         <source>Scanner not opened</source>
-        <translation type="unfinished">ບໍ່ໄດ້ເປີດສະແກນເຄື່ອງຈັກ</translation>
+        <translation>ບໍ່ໄດ້ເປີດສະແກນເຄື່ອງຈັກ</translation>
     </message>
     <message>
         <location filename="../src/device/scannerdevice.cpp" line="752"/>
         <source>Failed to open SANE device &apos;%1&apos;</source>
-        <translation type="unfinished"></translation>
+        <translation>ເປີດອຸປະກອນ SANE '%1' ບໍ່ສຳເລັດ</translation>
     </message>
     <message>
         <location filename="../src/device/scannerdevice.cpp" line="778"/>
         <source>Failed to start scan: %1</source>
-        <translation type="unfinished">ບໍ່ສາມາດເລີ່ມສະແກນ: %1</translation>
+        <translation>ບໍ່ສາມາດເລີ່ມສະແກນ: %1</translation>
     </message>
     <message>
         <location filename="../src/device/scannerdevice.cpp" line="794"/>
         <source>Failed to open temporary output file.</source>
-        <translation type="unfinished"></translation>
+        <translation>ເປີດໄຟລ໌ຜົນອອກຊົ່ວຄາວບໍ່ສຳເລັດ.</translation>
     </message>
     <message>
         <location filename="../src/device/scannerdevice.cpp" line="810"/>
         <source>Scan canceled by user</source>
-        <translation type="unfinished"></translation>
+        <translation>ຜູ້ໃຊ້ຍົກເລີກການສະແກນ</translation>
     </message>
     <message>
         <location filename="../src/device/scannerdevice.cpp" line="816"/>
         <source>Scan failed during read: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>ການສະແກນລົ້ມເຫຼວລະຫວ່າງການອ່ານ: %1</translation>
     </message>
 </context>
 <context>
@@ -283,7 +283,7 @@
     <message>
         <location filename="../src/ui/scannerswidget.cpp" line="65"/>
         <source>Loading devices...</source>
-        <translation type="unfinished">ກຳລັງໂຫຼດອຸປະກອນ...</translation>
+        <translation>ກຳລັງໂຫຼດອຸປະກອນ...</translation>
     </message>
     <message>
         <location filename="../src/ui/scannerswidget.cpp" line="171"/>
@@ -324,7 +324,7 @@
     <message>
         <location filename="../src/device/webcamdevice.cpp" line="263"/>
         <source>Device not open, cannot set resolution</source>
-        <translation type="unfinished"></translation>
+        <translation>ອຸປະກອນບໍ່ໄດ້ເປີດ, ບໍ່ສາມາດຕັ້ງຄວາມລະອຽດໄດ້</translation>
     </message>
     <message>
         <location filename="../src/device/webcamdevice.cpp" line="311"/>
@@ -340,7 +340,7 @@
     <message>
         <location filename="../src/device/webcamdevice.cpp" line="353"/>
         <source>Failed to restart stream after resolution change</source>
-        <translation type="unfinished"></translation>
+        <translation>ເລີ່ມສະຕຣີມໃໝ່ຫຼັງຈາກປ່ຽນຄວາມລະອຽດບໍ່ສຳເລັດ</translation>
     </message>
     <message>
         <location filename="../src/device/webcamdevice.cpp" line="394"/>

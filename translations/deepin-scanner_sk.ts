@@ -32,7 +32,7 @@
     <message>
         <location filename="../src/mainwindow.cpp" line="207"/>
         <source>Failed to open the device.</source>
-        <translation type="unfinished"></translation>
+        <translation>Zariadenie sa nepodarilo otvoriť.</translation>
     </message>
     <message>
         <source>Loading devices...</source>
@@ -69,7 +69,7 @@
     <message>
         <location filename="../src/ui/scanwidget.cpp" line="150"/>
         <source>Paper Size</source>
-        <translation type="unfinished"></translation>
+        <translation>Veľkosť papiera</translation>
     </message>
     <message>
         <location filename="../src/ui/scanwidget.cpp" line="168"/>
@@ -101,12 +101,12 @@
     <message>
         <location filename="../src/ui/scanwidget.cpp" line="251"/>
         <source>ADF</source>
-        <translation type="unfinished"></translation>
+        <translation>ADF</translation>
     </message>
     <message>
         <location filename="../src/ui/scanwidget.cpp" line="254"/>
         <source>Duplex</source>
-        <translation type="unfinished"></translation>
+        <translation>Duplex</translation>
     </message>
     <message>
         <location filename="../src/ui/scanwidget.cpp" line="267"/>
@@ -131,7 +131,7 @@
     <message>
         <location filename="../src/ui/scanwidget.cpp" line="277"/>
         <source>Auto</source>
-        <translation type="unfinished"></translation>
+        <translation>Automaticky</translation>
     </message>
     <message>
         <location filename="../src/ui/scanwidget.cpp" line="341"/>
@@ -156,12 +156,12 @@
     <message>
         <location filename="../src/ui/scanwidget.cpp" line="657"/>
         <source>Scan completed, saved to: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Skenovanie dokončené, uložené do: %1</translation>
     </message>
     <message>
         <location filename="../src/ui/scanwidget.cpp" line="661"/>
         <source>Failed to save scan.</source>
-        <translation type="unfinished"></translation>
+        <translation>Uloženie skenu zlyhalo.</translation>
     </message>
 </context>
 <context>
@@ -207,12 +207,12 @@
     <message>
         <location filename="../src/device/scannerdevice.cpp" line="144"/>
         <source>A scan is already in progress.</source>
-        <translation type="unfinished"></translation>
+        <translation>Skenovanie už prebieha.</translation>
     </message>
     <message>
         <location filename="../src/device/scannerdevice.cpp" line="327"/>
         <source>Failed to load scanned image from temp file.</source>
-        <translation type="unfinished"></translation>
+        <translation>Načítanie naskenovaného obrázka z dočasného súboru zlyhalo.</translation>
     </message>
 </context>
 <context>
@@ -220,42 +220,42 @@
     <message>
         <location filename="../src/device/scannerdevice.cpp" line="461"/>
         <source>Failed to get device list: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Získanie zoznamu zariadení zlyhalo: %1</translation>
     </message>
     <message>
         <location filename="../src/device/scannerdevice.cpp" line="577"/>
         <source>Failed to open SANE device &apos;%1&apos;: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Zariadenie SANE '%1' sa nepodarilo otvoriť: %2</translation>
     </message>
     <message>
         <location filename="../src/device/scannerdevice.cpp" line="736"/>
         <source>Scanner not opened</source>
-        <translation type="unfinished">Skenovanie nie je otvorené</translation>
+        <translation>Skenovanie nie je otvorené</translation>
     </message>
     <message>
         <location filename="../src/device/scannerdevice.cpp" line="752"/>
         <source>Failed to open SANE device &apos;%1&apos;</source>
-        <translation type="unfinished"></translation>
+        <translation>Zariadenie SANE '%1' sa nepodarilo otvoriť</translation>
     </message>
     <message>
         <location filename="../src/device/scannerdevice.cpp" line="778"/>
         <source>Failed to start scan: %1</source>
-        <translation type="unfinished">Nepodarilo sa spustiť skenovanie: %1</translation>
+        <translation>Nepodarilo sa spustiť skenovanie: %1</translation>
     </message>
     <message>
         <location filename="../src/device/scannerdevice.cpp" line="794"/>
         <source>Failed to open temporary output file.</source>
-        <translation type="unfinished"></translation>
+        <translation>Dočasný výstupný súbor sa nepodarilo otvoriť.</translation>
     </message>
     <message>
         <location filename="../src/device/scannerdevice.cpp" line="810"/>
         <source>Scan canceled by user</source>
-        <translation type="unfinished"></translation>
+        <translation>Používateľ zrušil skenovanie</translation>
     </message>
     <message>
         <location filename="../src/device/scannerdevice.cpp" line="816"/>
         <source>Scan failed during read: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Skenovanie počas čítania zlyhalo: %1</translation>
     </message>
 </context>
 <context>
@@ -283,7 +283,7 @@
     <message>
         <location filename="../src/ui/scannerswidget.cpp" line="65"/>
         <source>Loading devices...</source>
-        <translation type="unfinished">Načítavanie zariadení...</translation>
+        <translation>Načítavanie zariadení...</translation>
     </message>
     <message>
         <location filename="../src/ui/scannerswidget.cpp" line="171"/>
@@ -324,7 +324,7 @@
     <message>
         <location filename="../src/device/webcamdevice.cpp" line="263"/>
         <source>Device not open, cannot set resolution</source>
-        <translation type="unfinished"></translation>
+        <translation>Zariadenie nie je otvorené, nie je možné nastaviť rozlíšenie</translation>
     </message>
     <message>
         <location filename="../src/device/webcamdevice.cpp" line="311"/>
@@ -340,7 +340,7 @@
     <message>
         <location filename="../src/device/webcamdevice.cpp" line="353"/>
         <source>Failed to restart stream after resolution change</source>
-        <translation type="unfinished"></translation>
+        <translation>Reštartovanie toku po zmene rozlíšenia zlyhalo</translation>
     </message>
     <message>
         <location filename="../src/device/webcamdevice.cpp" line="394"/>
