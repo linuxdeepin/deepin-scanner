@@ -1037,7 +1037,12 @@ static QImage::Format imageFormatFor(const SANE_Parameters &parm)
             return QImage::Format_Grayscale8;
         }
         if (parm.depth == 16) {
+#if QT_VERSION >= QT_VERSION_CHECK(5, 13, 0)
             return QImage::Format_Grayscale16;
+#else
+            // Qt 5.11 has no 16-bit grayscale QImage format; fall back to the PNG temp file path.
+            return QImage::Format_Invalid;
+#endif
         }
         return QImage::Format_Invalid;
     }

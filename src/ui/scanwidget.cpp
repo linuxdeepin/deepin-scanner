@@ -545,7 +545,7 @@ void ScanWidget::onResolutionChanged(int index)
                         webcam->startPreview();
                     }
                 });
-                watcher->setFuture(QtConcurrent::run(&WebcamDevice::setResolution, webcam, width, height));
+                watcher->setFuture(QtConcurrent::run([webcam, width, height]() { return webcam->setResolution(width, height); }));
             }
         }
     }
