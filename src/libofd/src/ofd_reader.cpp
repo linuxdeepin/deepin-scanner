@@ -7,6 +7,7 @@
 #include <QDir>
 #include <QFile>
 #include <QFileInfo>
+#include <QTemporaryDir>
 #include <quazip.h>
 #include <quazipfile.h>
 #include <QDomDocument>
@@ -18,27 +19,18 @@ Reader::~Reader() {}
 
 bool Reader::readFile(const QString &path, QVector<QImage> &images)
 {
-    // 创建临时目录
-    QFileInfo fileInfo(path);
-    QString tempPath = QDir::tempPath() + QDir::separator() + fileInfo.baseName();
-    QDir tempDir(tempPath);
-    if (!tempDir.exists()) {
-        tempDir.mkpath(".");
-    }
-
-    // 解压OFD文件
-    if (!uncompressFile(path, tempPath)) {
-        removeDir(tempPath);
+    QTemporaryDir tempDir;
+    if (!tempDir.isValid()) {
         return false;
     }
 
-    // 提取图像
-    bool success = extractImages(tempPath, images);
+    QString tempPath = tempDir.path();
 
-    // 清理临时文件
-    removeDir(tempPath);
+    if (!uncompressFile(path, tempPath)) {
+        return false;
+    }
 
-    return success;
+    return extractImages(tempPath, images);
 }
 
 bool Reader::uncompressFile(const QString &path, const QString &extractPath)
