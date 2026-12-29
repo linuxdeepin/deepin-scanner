@@ -9,6 +9,7 @@
 #include <QTextStream>
 #include <QDateTime>
 #include <QFileInfo>
+#include <QTemporaryDir>
 #include <quazip.h>
 #include <quazipfile.h>
 
@@ -44,21 +45,17 @@ bool Writer::createFromImages(const QString &outputPath,
                             float pageWidth,
                             float pageHeight)
 {
-    QFileInfo fileInfo(outputPath);
-    QString tempPath = QDir::tempPath() + QDir::separator() + fileInfo.baseName();
-    QDir tempDir(tempPath);
-    if (!tempDir.exists()) {
-        tempDir.mkpath(".");
+    QTemporaryDir tempDir;
+    if (!tempDir.isValid()) {
+        return false;
     }
 
+    QString tempPath = tempDir.path();
     QString basePath = tempPath + QDir::separator();
     createOFDXmlFile(basePath);
     createDocFile(basePath, leftMargin, topMargin, images, pageWidth, pageHeight);
 
-    bool success = compressOFD(outputPath, tempPath);
-    removeDir(tempPath);
-
-    return success;
+    return compressOFD(outputPath, tempPath);
 }
 
 void Writer::createOFDXmlFile(const QString &path)
